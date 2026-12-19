@@ -24,3 +24,7 @@ analyzer.py.save
 .DS_Store
 .vscode/
 .idea/
+
+# Local AI development tool configuration
+.agents/
+.claude/
